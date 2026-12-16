@@ -54,7 +54,7 @@ In Europa il **GDPR (Art. 17 - Diritto all'oblio)** ti garantisce il diritto di 
 
 ### Installazione e Configurazione
 ```bash
-git clone https://github.com
+git clone https://github.com/michelabs01/osint-privacy-cleaner.git
 cd osint-privacy-cleaner
 pip install -r requirements.txt
 cp config.example.yaml config.yaml
@@ -73,9 +73,12 @@ python3 src/gdpr_generator.py
 ![Fase 2 GDPR Generator](assets/fase2_gdpr_generator.png)
 
 ---
-*Disclaimer: Progetto a scopo puramente educativo e di autodifesa digitale (Reg. UE 2016/679).*
+
 
 ### Fase 3: Invio PEC/SMTP e Controllo Scadenze Garante
 Esegui python3 src/mail_dispatcher.py per inviare le istanze via PEC e generare i reclami al Garante dopo 30 giorni.
 
 ![Fase 3 Mail Dispatcher](assets/fase3_mail_dispatcher.png)
+
+---
+*Disclaimer: Progetto a scopo puramente educativo e di autodifesa digitale (Reg. UE 2016/679).*
