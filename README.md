@@ -74,3 +74,8 @@ python3 src/gdpr_generator.py
 
 ---
 *Disclaimer: Progetto a scopo puramente educativo e di autodifesa digitale (Reg. UE 2016/679).*
+
+### Fase 3: Invio PEC/SMTP e Controllo Scadenze Garante
+Esegui python3 src/mail_dispatcher.py per inviare le istanze via PEC e generare i reclami al Garante dopo 30 giorni.
+
+![Fase 3 Mail Dispatcher](assets/fase3_mail_dispatcher.png)
