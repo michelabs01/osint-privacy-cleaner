@@ -5,6 +5,14 @@ user_profile:
   address: "Via Roma 1, 00100 Roma (RM), Italia"
   tax_id_hint: "RSSMRA80A01H501U"
 
+smtp_settings:
+  enabled: false
+  server: "smtps.pec.aruba.it"
+  port: 465
+  sender_email: "mario.rossi@pec.example.it"
+  password: "INSERISCI_LA_TUA_PASSWORD_APP_O_PEC"
+
 settings:
   language: "it"
   output_dir: "logs/generated_requests"
+  complaints_dir: "logs/garante_complaints"

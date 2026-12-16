@@ -2,21 +2,49 @@
   {
     "name": "Google Search (Diritto all'Oblio)",
     "dpo_email": "support-it@google.com",
+    "pec_email": "",
     "opt_out_url": "https://google.com"
   },
   {
-    "name": "Italiaonline (PagineBianche)",
+    "name": "Bing / Microsoft Search",
+    "dpo_email": "dpoffice@microsoft.com",
+    "pec_email": "",
+    "opt_out_url": "https://bing.com"
+  },
+  {
+    "name": "Italiaonline (PagineBianche / PagineGialle)",
     "dpo_email": "dpo@italiaonline.it",
+    "pec_email": "italiaonline@pec-italiaonline.it",
     "opt_out_url": "https://italiaonline.it"
   },
   {
-    "name": "Acxiom (Data Broker)",
+    "name": "Cerved Group (Informazioni Commerciali IT)",
+    "dpo_email": "dpo@cerved.com",
+    "pec_email": "cerved@pec.cerved.com",
+    "opt_out_url": "https://cerved.com"
+  },
+  {
+    "name": "CRIF S.p.A. (Sistemi Informazioni Creditizie)",
+    "dpo_email": "dirprivacy@crif.com",
+    "pec_email": "crif@pec.crif.com",
+    "opt_out_url": "https://crif.com"
+  },
+  {
+    "name": "Acxiom (Data Broker Globale)",
     "dpo_email": "euprivacy@acxiom.com",
+    "pec_email": "",
     "opt_out_url": "https://acxiom.com"
   },
   {
-    "name": "Criteo (Profilazione AdTech)",
+    "name": "Experian Italia (Marketing & Data)",
+    "dpo_email": "dpo.italia@experian.com",
+    "pec_email": "experianitalia@legalmail.it",
+    "opt_out_url": "https://experian.it"
+  },
+  {
+    "name": "Criteo (AdTech / Profilazione)",
     "dpo_email": "dpo@criteo.com",
+    "pec_email": "",
     "opt_out_url": "https://criteo.com"
   }
 ]

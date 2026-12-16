@@ -1,0 +1,22 @@
+ALL'AUTORITÀ GARANTE PER LA PROTEZIONE DEI DATI PERSONALI
+Piazza Venezia, 11 - 00187 Roma (RM)
+PEC: protocollo@pec.gpdp.it
+
+OGGETTO: Reclamo ex Art. 77 del Regolamento (UE) 2016/679 (GDPR) e Art. 142 D.Lgs. 196/2003 per mancato riscontro a istanza di esercizio dei diritti.
+
+Il/La sottoscritto/a {full_name}, nato/a e residente in {address}, C.F./Rif. {tax_id_hint}, email {email}, tel. {phone},
+
+ESPONE QUANTO SEGUE
+
+1. In data {request_date}, il/la sottoscritto/a ha inviato formale istanza ai sensi degli artt. 15, 17 e 21 del GDPR al Titolare del Trattamento "{company_name}" (contatto: {target_email}), chiedendo l'accesso e la cancellazione definitiva dei propri dati personali.
+2. Alla data odierna ({current_date}), è decorso il termine legale di un mese (30 giorni) previsto dall'Art. 12, par. 3, del GDPR, senza che il Titolare abbia fornito alcun riscontro (o fornendo riscontro incompleto).
+
+CHIEDE
+
+all'Ill.mo Garante di voler accertare la violazione della normativa vigente in materia di protezione dei dati personali e di ingiungere al Titolare "{company_name}" l'immediato adempimento dell'istanza di cancellazione, adottando gli opportuni provvedimenti sanzionatori ai sensi dell'Art. 83 GDPR.
+
+Si allega copia dell'istanza originaria e della relativa ricevuta di invio.
+
+Con osservanza,
+{full_name}
+Roma, {current_date}
