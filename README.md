@@ -87,3 +87,12 @@ Esegui python3 src/mail_dispatcher.py per inviare le istanze via PEC e generare 
 
 ---
 *Disclaimer: Progetto a scopo puramente educativo e di autodifesa digitale (Reg. UE 2016/679).*
+
+## 📄 Moduli Pronti da Scaricare (Senza usare Python)
+Se non vuoi usare il terminale, nella cartella **[moduli_pronti_da_scaricare](moduli_pronti_da_scaricare/)** trovi 3 modelli Word/Testo già impaginati con istruzioni passo-passo:
+1. **01_Istanza_Cancellazione_GDPR.txt** – Da inviare all azienda per chiedere la cancellazione.
+2. **02_Sollecito_Mancata_Risposta.txt** – Da inviare se non rispondono dopo 30 giorni.
+3. **03_Reclamo_Garante_Privacy.txt** – Modulo ufficiale da inviare via PEC al Garante della Privacy.
+
+---
+

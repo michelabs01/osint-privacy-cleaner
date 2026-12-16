@@ -1,0 +1,30 @@
+=============================================================================
+ISTRUZIONI PER L'UTENTE (CANCELLA QUESTA PARTE PRIMA DI INVIARE):
+Usa questo modulo se sono passati 30 giorni dall'invio della prima richiesta
+e non hai ancora ricevuto risposta. Dai all'azienda altri 7 giorni prima di
+rivolgerti al Garante della Privacy.
+=============================================================================
+
+Oggetto: SOLLECITO - Istanza GDPR del [DATA PRIMA RICHIESTA] - Preavviso di reclamo al Garante
+
+Spett.le [NOME DELL'AZIENDA / DATA BROKER],
+All'attenzione del DPO / Ufficio Privacy,
+
+Il/La sottoscritto/a [NOME E COGNOME] (email: [LA TUA EMAIL], tel: [IL TUO NUMERO]),
+
+PREMESSO CHE
+
+in data [DATA PRIMA RICHIESTA] ha inviato formale istanza di accesso e cancellazione dati ai sensi degli artt. 15, 17 e 21 del GDPR,
+
+RILEVATO CHE
+
+è ormai decorso il termine legale di 30 giorni previsto dall'Art. 12, par. 3, del GDPR senza che sia pervenuto alcun riscontro,
+
+INVITA E DIFFIDA
+
+Codesta Società a provvedere entro e non oltre 7 giorni dal ricevimento della presente all'integrale adempimento dell'istanza. In difetto, verrà depositato formale reclamo all'Autorità Garante per la Protezione dei Dati Personali ai sensi dell'Art. 77 del GDPR.
+
+Distinti saluti,
+
+[NOME E COGNOME]
+Data: [GG/MM/AAAA]
