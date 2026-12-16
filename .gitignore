@@ -1,0 +1,9 @@
+config.yaml
+logs/*.csv
+logs/*.txt
+logs/*.eml
+logs/generated_requests/
+venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,21 @@
+Subject: Formal Request for Data Erasure and Right to Object (Articles 15, 17, and 21 of the EU GDPR)
+
+Dear {company_name} Data Protection Officer / Privacy Team,
+
+I, {full_name}, residing at {address}, reachable via email at {email} and phone at {phone}, am writing to formally exercise my rights under the General Data Protection Regulation (Regulation (EU) 2016/679 - GDPR).
+
+I have reason to believe that my personal data is being stored, processed, profiled, or sold/shared with third parties within your databases. Therefore, I formally request that you:
+
+1. Right of Access (Art. 15 GDPR): Confirm whether personal data concerning me is being processed, and disclose the specific source from which my data was obtained, as well as any third parties to whom my data has been disclosed or sold.
+2. Right to Erasure (Art. 17 GDPR): Permanently erase all personal data associated with my identity (including name, email address, phone number, physical address, and any associated advertising or behavioral profiles) from your systems and backups.
+3. Right to Object (Art. 21 GDPR): Immediately cease processing my personal data for direct marketing, profiling, or data brokerage purposes, and add my details to your internal suppression list to prevent future re-collection.
+
+Please note that under Article 12(3) of the GDPR, you are legally required to respond to this request without undue delay and at the latest within one month (30 days) of receipt. 
+
+Should you fail to comply within this statutory timeframe, I reserve the right to lodge a formal complaint with the relevant Supervisory Authority under Article 77 of the GDPR.
+
+Sincerely,
+
+{full_name}
+Date: {current_date}
+

@@ -1,0 +1,16 @@
+Oggetto: Istanza di esercizio dei diritti GDPR (Artt. 15, 17 e 21 Reg. UE 2016/679)
+
+Spett.le {company_name},
+All'attenzione del Titolare del Trattamento / DPO,
+
+Il/La sottoscritto/a {full_name}, residente in {address}, email {email}, tel. {phone} (rif. {tax_id_hint}),
+
+CHIEDE FORMALMENTE ai sensi del Regolamento (UE) 2016/679 (GDPR):
+1. Art. 15 (Accesso): conferma del trattamento dei propri dati e origine degli stessi.
+2. Art. 17 (Cancellazione): cancellazione immediata e definitiva di tutti i propri dati dai Vostri archivi.
+3. Art. 21 (Opposizione): cessazione immediata di marketing, profilazione o cessione a terzi.
+
+Si ricorda che il termine legale di riscontro è di 30 giorni dal ricevimento (Art. 12, par. 3, GDPR).
+
+Distinti saluti,
+{full_name} - Data: {current_date}

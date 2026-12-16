@@ -1,0 +1,10 @@
+user_profile:
+  full_name: "Mario Rossi"
+  email: "mario.rossi@example.com"
+  phone: "+39 333 0000000"
+  address: "Via Roma 1, 00100 Roma (RM), Italia"
+  tax_id_hint: "RSSMRA80A01H501U"
+
+settings:
+  language: "it"
+  output_dir: "logs/generated_requests"

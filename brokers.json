@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Google Search (Diritto all'Oblio)",
+    "dpo_email": "support-it@google.com",
+    "opt_out_url": "https://google.com"
+  },
+  {
+    "name": "Italiaonline (PagineBianche)",
+    "dpo_email": "dpo@italiaonline.it",
+    "opt_out_url": "https://italiaonline.it"
+  },
+  {
+    "name": "Acxiom (Data Broker)",
+    "dpo_email": "euprivacy@acxiom.com",
+    "opt_out_url": "https://acxiom.com"
+  },
+  {
+    "name": "Criteo (Profilazione AdTech)",
+    "dpo_email": "dpo@criteo.com",
+    "opt_out_url": "https://criteo.com"
+  }
+]
