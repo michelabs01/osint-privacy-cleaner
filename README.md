@@ -81,4 +81,9 @@ Esegui python3 src/mail_dispatcher.py per inviare le istanze via PEC e generare 
 ![Fase 3 Mail Dispatcher](assets/fase3_mail_dispatcher.png)
 
 ---
+
+#### Esempio di Reclamo al Garante generato dopo 30 giorni
+![Reclamo Garante Privacy](assets/fase4_reclamo_garante.png)
+
+---
 *Disclaimer: Progetto a scopo puramente educativo e di autodifesa digitale (Reg. UE 2016/679).*
